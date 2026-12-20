@@ -1,0 +1,3 @@
+# Lab 2.3 — Building a Compliant AWS S3 Resource
+
+This Terraform project implements an AWS S3 security baseline aligned with NIST 800-53 controls SC-28, AC-3, AU-3, AU-6, and CM-6 through AES256 encryption at rest, public access restrictions, access logging, dedicated audit log storage, versioning, and standardized compliance tags. Configuration settings were independently verified using AWS CLI, and machine-readable compliance evidence was generated in `evidence/lab-2-3/plan.json` and `evidence/lab-2-3/state.json`.
